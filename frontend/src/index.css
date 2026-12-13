@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --hud-bg: #02060b;
+  --hud-surface: #05111a;
+  --hud-surface-alt: #040d15;
+  --hud-border: #0e3a4a;
+  --hud-cyan: #00d8ff;
+  --hud-cyan-soft: #22d3ee;
+  --hud-label: #2e8ba6;
+  --hud-muted: #648797;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  background-color: var(--hud-bg);
+  color: #e2f5fb;
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-hud-mono {
+  font-family: ui-monospace, 'Cascadia Mono', 'JetBrains Mono', Consolas, monospace;
+}
+
+/* Subtle tactical grid backdrop matching the reference HUD */
+.hud-grid-bg {
+  background-color: #02060b;
+  background-image:
+    linear-gradient(to right, rgba(14, 58, 74, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(14, 58, 74, 0.14) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #030910;
+}
+::-webkit-scrollbar-thumb {
+  background: #0e3a4a;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00d8ff;
+}
